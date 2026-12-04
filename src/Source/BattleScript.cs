@@ -16,7 +16,7 @@ namespace Memoria.EchoS
     public class BattleScript : IOverloadVABattleScript
     {
         private static readonly string EchoSFileIni = "[Tsunamods] Echo-S 9 Disc 1 Demo/Echo-S-9.ini";
-        private static Boolean VAHelpDialogBoxEnabled = false;
+        private static Boolean VAHelpDialogBoxEnabled = true;
 
         public void Initialize()
         {
